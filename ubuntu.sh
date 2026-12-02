@@ -17,6 +17,7 @@ echo "======== Setting up Ubuntu 26.04 ========"
 echo "======== upgrade ========"
 source "ubuntu/upgrade/packages.sh"
 source "ubuntu/upgrade/snap.sh"
+# source "ubuntu/upgrade/firmware.sh"
 
 echo "======== bashrc ========"
 source "ubuntu/bashrc/set-lc_all-variable.sh"
